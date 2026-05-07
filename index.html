@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eldho | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<nav>
+    <h2>Hey there! I'm Eldho</h2>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button id="toggle">🌙</button>
+</nav>
+
+<header id="hero">
+    <img src="yourphoto.png.png" class="profile">
+    <h1>Eldho Sajimon Chenayappillil</h1>
+    <p>Aspiring Developer | VIT-AP</p>
+    <button class="btn" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+        View Projects
+    </button>
+</header>
+
+<section id="about" class="card hidden">
+    <h2>About Me</h2>
+    <p>I am a B.Tech Computer Science (AI/ML) student at VIT-AP currently in my first year, passionate about development and problem-solving.</p>
+    <p>I’m currently focused on improving my skills in machine learning, data analysis, artificial intelligence and development, while looking for opportunities to gain real-world experience through internships and projects.
+    
+    </p>
+</section>
+
+<section id="education" class="card hidden">
+    <h2>Education</h2>
+    <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div>
+            <h3>Vellore Institute of Technology, AP</h3>
+            <p>B.Tech Computer Science (AI/ML)</p>
+            <p>2025 – 2029 | 1st Year</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="card hidden">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill-box">🐍 Python</div>
+        <div class="skill-box">🌐 HTML & CSS</div>
+        <div class="skill-box">🗄️ MySQL</div>
+        <div class="skill-box">⚡ Arduino</div>
+    </div>
+</section>
+
+<section id="projects" class="card hidden">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <div class="project-icon">🚗</div>
+            <h3>Anti-Sleep Driving Glasses</h3>
+            <p>Designed and built a wearable system to detect driver drowsiness using an IR sensor to monitor eyelid
+movement. Implemented an alert mechanism that triggers a buzzer when eyes remain closed beyond a
+threshold.
+Collaborated on developing the Arduino-based logic with assistance from online resources and
+independently designed the circuit for real-time detection and response.
+Achievement: Secured 1st place for the project at school level.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">📊</div>
+            <h3>Student Performance Predictor</h3>
+            <p>Built an interactive machine learning model to predict student performance based on study hours,
+attendance, and sleep patterns. Implemented data preprocessing, model training, evaluation, and
+visualization.</p>
+            <a href="https://github.com/eldho123456" target="_blank" class="project-btn">View Code</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="card hidden">
+    <section id="contact" class="card hidden">
+    <h2>Contact</h2>
+
+    <div class="contact-links">
+
+        <a href="mailto:eldhochenayappillil@gmail.com" class="contact-btn">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail Logo">
+            Gmail
+        </a>
+
+        <a href="https://github.com/eldho123456" target="_blank" class="contact-btn">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub Logo">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/eldho-sajimon-4365242b0/" target="_blank" class="contact-btn">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Logo">
+            LinkedIn
+        </a>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
